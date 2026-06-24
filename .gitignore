@@ -1,0 +1,29 @@
+# Build artifacts
+.build/
+build/
+dist/
+
+# App bundles
+*.app
+
+# Packaged releases
+*.dmg
+*.zip
+
+# Icon generation intermediates
+icon.iconset/
+
+# System files
+.DS_Store
+*/.DS_Store
+
+# Xcode
+DerivedData/
+*.xcuserdata
+*.xcworkspace/xcuserdata/
+
+# SwiftPM caches
+.swiftpm/
+
+# Project-specific Claude Code config
+.claude/
